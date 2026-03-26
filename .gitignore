@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Data (large files — not tracked in git)
+data/
+*.npz
+!outputs/pinn_mecanum_full/eval_results.npz
+
+# Models (large files)
+*.pt
+*.pth
+*.onnx
+
+# Environment
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
